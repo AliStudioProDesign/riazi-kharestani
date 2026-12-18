@@ -1,199 +1,133 @@
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>DANIKO | دانیکو</title>
-  <meta name="description" content="دانیکو؛ فضای آموزشی و ارتباطی دانش‌آموزان">
-  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ریاضی خارستانی | استاد خارستانی</title>
 
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&family=Gulzar&display=swap" rel="stylesheet">
 
-    body {
-      font-family: 'Vazirmatn', sans-serif;
-      background: #100d25;
-      color: white;
-      min-height: 100vh;
-      overflow-x: hidden;
-    }
-
-    .background {
-      position: fixed;
-      inset: 0;
-      z-index: -1;
-      background:
-        radial-gradient(circle at 15% 20%, #7139b955, transparent 30%),
-        radial-gradient(circle at 85% 70%, #167ce955, transparent 30%),
-        #100d25;
-    }
-
-    header {
-      max-width: 1150px;
-      margin: auto;
-      padding: 25px 24px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    .logo {
-      font-size: 29px;
-      font-weight: 900;
-      letter-spacing: 2px;
-      color: #bca3ff;
-    }
-
-    .logo span { color: white; }
-
-    .top-button {
-      color: white;
-      text-decoration: none;
-      padding: 11px 22px;
-      border: 1px solid #ffffff35;
-      border-radius: 30px;
-      transition: .3s;
-    }
-
-    .top-button:hover {
-      background: #7956db;
-    }
-
-    main {
-      max-width: 1050px;
-      margin: auto;
-      padding: 65px 24px 80px;
-      text-align: center;
-    }
-
-    .tag {
-      display: inline-block;
-      padding: 9px 20px;
-      border-radius: 30px;
-      background: #8b65e52c;
-      color: #d3c3ff;
-      border: 1px solid #a68aff55;
-      margin-bottom: 25px;
-    }
-
-    h1 {
-      font-size: clamp(45px, 8vw, 82px);
-      font-weight: 900;
-      line-height: 1.4;
-    }
-
-    h1 span {
-      background: linear-gradient(90deg, #a68aff, #59c7ff);
-      -webkit-background-clip: text;
-      color: transparent;
-    }
-
-    .description {
-      color: #c4bfd9;
-      font-size: 17px;
-      line-height: 2.2;
-      max-width: 620px;
-      margin: 18px auto 30px;
-    }
-
-    .actions {
-      display: flex;
-      justify-content: center;
-      gap: 14px;
-      flex-wrap: wrap;
-    }
-
-    .button {
-      display: inline-block;
-      padding: 15px 32px;
-      border-radius: 16px;
-      text-decoration: none;
-      font-weight: 800;
-      font-family: inherit;
-      transition: .25s;
-      cursor: pointer;
-    }
-
-    .primary {
-      color: white;
-      background: linear-gradient(120deg, #7956e9, #438df3);
-      box-shadow: 0 10px 35px #7654db55;
-    }
-
-    .secondary {
-      color: white;
-      background: #ffffff12;
-      border: 1px solid #ffffff35;
-    }
-
-    .button:hover {
-      transform: translateY(-4px);
-    }
-
-    .features {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
-      margin-top: 85px;
-    }
-
-    .card {
-      background: #ffffff0d;
-      border: 1px solid #ffffff20;
-      border-radius: 24px;
-      padding: 30px 18px;
-      transition: .3s;
-      backdrop-filter: blur(10px);
-    }
-
-    .card:hover {
-      transform: translateY(-8px);
-      border-color: #9c7bff;
-    }
-
-    .icon {
-      font-size: 43px;
-      margin-bottom: 15px;
-    }
-
-    .card h3 {
-      font-size: 19px;
-      margin-bottom: 10px;
-    }
-
-    .card p {
-      font-size: 13px;
-      color: #bdb8d3;
-      line-height: 2;
-    }
-
-    footer {
-      text-align: center;
-      padding: 25px;
-      color: #c5bedb;
-      border-top: 1px solid #ffffff15;
-      font-size: 14px;
-    }
-
-    footer strong { color: #b69aff; }
-
-    @media(max-width: 650px) {
-      main { padding-top: 45px; }
-      .features { grid-template-columns: 1fr; margin-top: 55px; }
-      h1 { font-size: 47px; }
-    }
-  </style>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+ font-family:Vazirmatn,sans-serif;
+ background:#f6f7fc;
+ color:#202d48;
+ line-height:1.9;
+}
+.hand{font-family:Gulzar,serif}
+header{
+ background:white;padding:18px 7%;
+ display:flex;justify-content:space-between;
+ align-items:center;box-shadow:0 3px 20px #0000000c
+}
+.logo{font-size:23px;font-weight:800;color:#172554}
+.logo span{color:#8061bd}
+.hero{
+ width:88%;max-width:1200px;margin:35px auto;
+ padding:65px 7%;border-radius:30px;color:white;
+ background:linear-gradient(120deg,#172554,#3156a5,#8061bd);
+ position:relative;overflow:hidden;
+}
+.hero:after{
+ content:"∑";position:absolute;left:5%;top:-75px;
+ font-size:300px;color:#ffffff12
+}
+.hero-content{position:relative;z-index:1;max-width:650px}
+.tag{
+ background:#ffffff20;padding:5px 16px;
+ border-radius:30px;font-size:13px
+}
+.hero h1{font-size:clamp(30px,5vw,47px);margin:22px 0}
+.hero h1 span{color:#ffdc94}
+.hero p{color:#e8edff;font-size:15px}
+.teacher{color:#ffdc94;font-size:21px;margin-top:22px}
+.section{width:88%;max-width:1200px;margin:65px auto}
+.heading{text-align:center;margin-bottom:35px}
+.heading h2{font-size:30px;color:#172554}
+.heading p{color:#778198;font-size:14px}
+.grades{
+ display:grid;grid-template-columns:repeat(3,1fr);gap:22px
+}
+.grade{
+ text-decoration:none;color:inherit;background:white;
+ border:1px solid #e8eaf3;border-radius:24px;
+ padding:30px 20px;text-align:center;
+ box-shadow:0 8px 25px #17255408;
+ transition:.25s
+}
+.grade:hover{transform:translateY(-7px);box-shadow:0 15px 35px #17255418}
+.icon{
+ width:75px;height:75px;border-radius:23px;
+ background:#edf2ff;display:grid;place-items:center;
+ font-size:34px;margin:0 auto 15px
+}
+.grade:nth-child(2) .icon{background:#f1eaff}
+.grade:nth-child(3) .icon{background:#fff1df}
+.grade h3{font-size:23px;color:#172554}
+.grade p{font-size:13px;color:#788398;margin:8px 0 18px}
+.btn{
+ display:inline-block;background:#edf2ff;color:#3156a5;
+ padding:7px 20px;border-radius:12px;font-size:13px;font-weight:700
+}
+.friendship{
+ background:white;border-radius:25px;padding:35px 20px;
+ text-align:center;margin-top:55px;border:1px solid #e8eaf3
+}
+.friendship h2{color:#8061bd;font-size:26px;margin-bottom:10px}
+.friendship p{font-size:14px;color:#778198;max-width:650px;margin:auto}
+footer{
+ background:#172554;color:#dce5ff;text-align:center;
+ padding:25px;margin-top:70px;font-size:13px
+}
+footer strong{color:#ffdc94}
+@media(max-width:750px){
+ .grades{grid-template-columns:1fr}
+ .hero{padding:45px 8%}
+ header{padding:15px 6%}
+}
+</style>
 </head>
 
 <body>
-  <div class="background"></div>
 
-  <header>
-    <div class="logo">DANI<span>KO</span></div>
-    <a class="top-button" href="#features">امکانات دانیکو</a>
-  </header>
+<header>
+ <div class="logo">ریاضی <span>خارستانی</span></div>
+ <div style="font-size:13px;color:#778198">آموزش، دوستی، پیشرفت ✨</div>
+</header>
 
-  <main>
-    <div class="tag">✨ دنیای جدید یادگیری</div>
+<main>
+ <section class="hero">
+  <div class="hero-content">
+   <span class="tag">فضای آموزشی ریاضی</span>
+   <h1 class="hand">با هم یاد می‌گیریم، با هم <span>پیشرفت می‌کنیم</span></h1>
+   <p>اینجا جایی برای یادگیری، پرسیدن سؤال، رفع اشکال و همراهی با معلم و دوستانمان است.</p>
+   <div class="teacher hand">با همراهی استاد خارستانی</div>
+  </div>
+ </section>
 
-    <h1
+ <section class="section">
+  <div class="heading">
+   <h2 class="hand">پایه تحصیلی خودت را انتخاب کن</h2>
+   <p>برای ورود به فضای آموزشی پایه خودت، روی کارت موردنظر بزن.</p>
+  </div>
+
+  <div class="grades">
+   <a href="grade7.html" class="grade">
+    <div class="icon">📘</div>
+    <h3>پایه هفتم</h3>
+    <p>شروع یک مسیر تازه برای یادگیری ریاضی</p>
+    <span class="btn">ورود به پایه هفتم ←</span>
+   </a>
+
+   <a href="grade8.html" class="grade">
+    <div class="icon">📗</div>
+    <h3>پایه هشتم</h3>
+    <p>تمرین بیشتر، یادگیری بهتر و پیشرفت</p>
+    <span class="btn">ورود به پایه هشتم ←</span>
+   </a>
+
+   <a href="grade9.html" class="grade">
+    <div class="icon">📙</div>
+    <h3>پایه نهم</h3>
+    <p>آماد
